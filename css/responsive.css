@@ -1,0 +1,146 @@
+/**
+ * responsive.css
+ * Mobile-first Responsive Breakpoints & Print Stylesheet (FR-09)
+ */
+
+/* Small Devices & Tablets (min-width: 640px) */
+@media (min-width: 640px) {
+  .app-container {
+    max-width: 680px;
+  }
+
+  .search-filter-section {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .search-input-wrapper {
+    flex: 2;
+  }
+
+  .filter-select {
+    flex: 1;
+  }
+
+  .modal-dialog {
+    max-width: 520px;
+  }
+}
+
+/* Desktop & Laptops (min-width: 1024px) */
+@media (min-width: 1024px) {
+  .app-container {
+    max-width: 1120px;
+  }
+
+  .main-content {
+    padding: var(--space-6);
+    padding-bottom: var(--space-8);
+  }
+
+  .sub-header-bar {
+    margin: calc(-1 * var(--space-6)) calc(-1 * var(--space-6)) var(--space-5);
+    padding: var(--space-3) var(--space-6);
+  }
+
+  /* Desktop Top Navigation Bar */
+  .bottom-nav-bar {
+    position: static;
+    height: auto;
+    border-top: none;
+    background-color: var(--color-bg-surface);
+    box-shadow: none;
+    justify-content: flex-start;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-6);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .nav-item-btn {
+    flex-direction: row;
+    flex: initial;
+    padding: 8px 16px;
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-sm);
+    gap: var(--space-2);
+    height: auto;
+  }
+
+  .nav-item-btn.active {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary);
+  }
+
+  .nav-item-btn .badge-dot {
+    top: 6px;
+    right: 6px;
+    margin-left: 0;
+  }
+
+  /* Stat Grid */
+  .stat-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* 2-column project cards */
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+  }
+
+  .projects-grid .card {
+    margin-bottom: 0;
+  }
+
+  /* Detail layout */
+  .detail-layout-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: var(--space-5);
+    align-items: start;
+  }
+}
+
+/* Print Stylesheet for FR-09 (รายงาน PDF / สั่งพิมพ์) */
+.report-print-header {
+  display: none;
+}
+
+@media print {
+  body {
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
+  }
+
+  .prototype-disclaimer-banner,
+  .role-switcher-bar,
+  .app-header,
+  .sub-header-bar,
+  .bottom-nav-bar,
+  .no-print,
+  .btn,
+  .search-filter-section,
+  .modal-overlay,
+  .toast-container {
+    display: none !important;
+  }
+
+  .main-content {
+    padding: 0 !important;
+  }
+
+  .card {
+    border: 1px solid #D1D5DB !important;
+    box-shadow: none !important;
+    page-break-inside: avoid;
+  }
+
+  .report-print-header {
+    display: block !important;
+    text-align: center;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #8B1E2F;
+    padding-bottom: 10px;
+  }
+}

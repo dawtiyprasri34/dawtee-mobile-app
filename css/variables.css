@@ -1,0 +1,95 @@
+/**
+ * variables.css
+ * Design System Tokens ตามเอกสาร Design.md หัวข้อ 1.3
+ *
+ * โทนสีหลัก: แดงเข้ม/แดงเลือดหมู (Maroon / Dark Red)
+ * พื้นหลัง: ขาว และ เทาอ่อน
+ * สีสถานะ: เทา = รอดำเนินการ, น้ำเงิน = กำลังดำเนินการ, ส้ม = รอตรวจสอบ, เขียว = เสร็จสิ้น
+ */
+
+:root {
+  /* Primary Brand Palette (แดงเข้ม / แดงเลือดหมู) */
+  --color-primary: #8B1E2F;
+  --color-primary-dark: #6B1321;
+  --color-primary-light: #A93245;
+  --color-primary-soft: #FBECEF;
+  --color-primary-border: #EAC4CB;
+  --color-primary-glow: rgba(139, 30, 47, 0.22);
+
+  /* Neutral Surfaces & Backgrounds (ขาว / เทาอ่อน) */
+  --color-bg-app: #F4F5F7;
+  --color-bg-surface: #FFFFFF;
+  --color-bg-subtle: #F9FAFB;
+  --color-bg-muted: #EBEEF2;
+
+  /* Text Colors */
+  --color-text-main: #1F2937;
+  --color-text-muted: #6B7280;
+  --color-text-light: #9CA3AF;
+  --color-text-on-primary: #FFFFFF;
+
+  /* Borders */
+  --color-border: #E5E7EB;
+  --color-border-soft: #F3F4F6;
+  --color-border-focus: #8B1E2F;
+
+  /* Status Colors ตาม Design.md 1.3 (เทา / น้ำเงิน / ส้ม / เขียว) */
+  --status-pending: #4B5563;        /* เทา = รอดำเนินการ */
+  --status-pending-bg: #F3F4F6;
+  --status-pending-border: #D1D5DB;
+
+  --status-inprogress: #1D4ED8;     /* น้ำเงิน = กำลังดำเนินการ */
+  --status-inprogress-bg: #EFF6FF;
+  --status-inprogress-border: #BFDBFE;
+
+  --status-review: #C2410C;         /* ส้ม = รอตรวจสอบ */
+  --status-review-bg: #FFF7ED;
+  --status-review-border: #FED7AA;
+
+  --status-completed: #15803D;      /* เขียว = เสร็จสิ้น / ผ่าน */
+  --status-completed-bg: #F0FDF4;
+  --status-completed-border: #BBF7D0;
+
+  --status-revision: #B91C1C;       /* แดง = ต้องแก้ไข / ข้อผิดพลาด */
+  --status-revision-bg: #FEF2F2;
+  --status-revision-border: #FECACA;
+
+  /* Typography (ขนาดเนื้อหา 14–16px อ่านง่าย) */
+  --font-family-base: 'Prompt', 'Noto Sans Thai', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-size-xs: 0.75rem;     /* 12px */
+  --font-size-sm: 0.875rem;    /* 14px */
+  --font-size-base: 1rem;      /* 16px */
+  --font-size-md: 1.125rem;    /* 18px */
+  --font-size-lg: 1.25rem;     /* 20px */
+  --font-size-xl: 1.5rem;      /* 24px */
+  --font-size-2xl: 1.875rem;   /* 30px */
+
+  /* Spacing */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-5: 1.25rem;  /* 20px */
+  --space-6: 1.5rem;   /* 24px */
+  --space-8: 2rem;     /* 32px */
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(17, 24, 39, 0.06);
+  --shadow-md: 0 4px 12px rgba(17, 24, 39, 0.08);
+  --shadow-lg: 0 10px 25px rgba(17, 24, 39, 0.12);
+  --shadow-floating: 0 18px 36px rgba(17, 24, 39, 0.18);
+
+  /* Touch Target (Mobile-first >= 44px) */
+  --touch-target-min: 44px;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 220ms ease;
+}
